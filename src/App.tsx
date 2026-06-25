@@ -1,26 +1,51 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React, { useState, useEffect } from "react";
+import LogoIntro from "./components/LogoIntro";
+import Sidebar from "./components/Sidebar";
+import TypeWriter from "./components/Typewriter";
+import AboutMe from "./components/AboutMe";
+import Socials from "./components/Socials";
+import Divider from "./components/Divider";
+import "./style/App.css";
 
-function App() {
+const App: React.FC = () => {
+  const [introDone, setIntroDone] = useState(false);
+  const [isLandscape, setIsLandscape] = useState(window.innerWidth > window.innerHeight);
+
+  useEffect(() => {
+    const handleResize = () => setIsLandscape(window.innerWidth > window.innerHeight);
+    window.addEventListener("resize", handleResize);
+    window.addEventListener("orientationchange", handleResize);
+    return () => {
+      window.removeEventListener("resize", handleResize);
+      window.removeEventListener("orientationchange", handleResize);
+    };
+  }, []);
+
+  if (!isLandscape) {
+    alert("This site is optimized for desktop use.\nMobile and tablet versions are currently in development and will be available soon.\nThank you for your patience.");
+    window.history.back();
+    return null; // prevent rendering the site
+  }
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app-container">
+      {!introDone && <LogoIntro onFinish={() => setIntroDone(true)} />}
+      {introDone && (
+        <div className="home-screen ease-in">
+          <img src="/logo.png" alt="Logo" className="logo top-right" />
+          <div className="main-layout">
+            <Sidebar />
+            <Divider />
+            <div className="content">
+              <TypeWriter />
+              <AboutMe />
+            </div>
+            <Socials />
+          </div>
+        </div>
+      )}
     </div>
   );
-}
+};
 
 export default App;
