@@ -1,19 +1,19 @@
 {
   "files": {
-    "main.css": "/dinoverse/static/css/main.aab48a1b.css",
-    "main.js": "/dinoverse/static/js/main.e1000071.js",
-    "static/js/453.e7a333aa.chunk.js": "/dinoverse/static/js/453.e7a333aa.chunk.js",
-    "static/media/instagram.png": "/dinoverse/static/media/instagram.2a72c70b978258a7bacc.png",
-    "static/media/email.png": "/dinoverse/static/media/email.01d14009eed8d427a632.png",
-    "static/media/github.png": "/dinoverse/static/media/github.416f4c6c816e246bf8f2.png",
-    "static/media/linkedin.png": "/dinoverse/static/media/linkedin.d9e540a470c0013f9bc0.png",
-    "index.html": "/dinoverse/index.html",
-    "main.aab48a1b.css.map": "/dinoverse/static/css/main.aab48a1b.css.map",
-    "main.e1000071.js.map": "/dinoverse/static/js/main.e1000071.js.map",
-    "453.e7a333aa.chunk.js.map": "/dinoverse/static/js/453.e7a333aa.chunk.js.map"
+    "main.css": "/Dinoverse/static/css/main.aab48a1b.css",
+    "main.js": "/Dinoverse/static/js/main.60d4ce43.js",
+    "static/js/453.e7a333aa.chunk.js": "/Dinoverse/static/js/453.e7a333aa.chunk.js",
+    "static/media/instagram.png": "/Dinoverse/static/media/instagram.2a72c70b978258a7bacc.png",
+    "static/media/email.png": "/Dinoverse/static/media/email.01d14009eed8d427a632.png",
+    "static/media/github.png": "/Dinoverse/static/media/github.416f4c6c816e246bf8f2.png",
+    "static/media/linkedin.png": "/Dinoverse/static/media/linkedin.d9e540a470c0013f9bc0.png",
+    "index.html": "/Dinoverse/index.html",
+    "main.aab48a1b.css.map": "/Dinoverse/static/css/main.aab48a1b.css.map",
+    "main.60d4ce43.js.map": "/Dinoverse/static/js/main.60d4ce43.js.map",
+    "453.e7a333aa.chunk.js.map": "/Dinoverse/static/js/453.e7a333aa.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.aab48a1b.css",
-    "static/js/main.e1000071.js"
+    "static/js/main.60d4ce43.js"
   ]
 }
