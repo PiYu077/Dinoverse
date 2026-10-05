@@ -1,14 +1,13 @@
 import React, { useState, useEffect } from "react";
-import LogoIntro from "./components/LogoIntro";
 import Sidebar from "./components/Sidebar";
 import TypeWriter from "./components/Typewriter";
 import AboutMe from "./components/AboutMe";
 import Socials from "./components/Socials";
 import Divider from "./components/Divider";
+import Logo from "./assets/logo.png";
 import "./style/App.css";
 
 const App: React.FC = () => {
-  const [introDone, setIntroDone] = useState(false);
   const [isLandscape, setIsLandscape] = useState(window.innerWidth > window.innerHeight);
 
   useEffect(() => {
@@ -29,10 +28,8 @@ const App: React.FC = () => {
 
   return (
     <div className="app-container">
-      {!introDone && <LogoIntro onFinish={() => setIntroDone(true)} />}
-      {introDone && (
         <div className="home-screen ease-in">
-          <img src="/logo.png" alt="Logo" className="logo top-right" />
+          <img src={Logo} alt="Logo" className="logo top-right" />
           <div className="main-layout">
             <Sidebar />
             <Divider />
@@ -43,7 +40,6 @@ const App: React.FC = () => {
             <Socials />
           </div>
         </div>
-      )}
     </div>
   );
 };

@@ -14,28 +14,6 @@ body, html, #root {
   flex-direction: column;
 }
 
-.logo-intro {
-  position: fixed;
-  top: 0; left: 0;
-  width: 100%; height: 100%;
-  background: #0C1B2D;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  transition: opacity 1s ease;
-}
-
-.logo-intro.fade-out {
-  opacity: 0;
-  pointer-events: none;
-}
-
-.logo-video {
-  width: 60%;
-  height: auto;
-}
-
 .logo.top-right {
   position: absolute;
   top: 1rem;
